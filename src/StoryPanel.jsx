@@ -45,7 +45,19 @@ export default function StoryPanel({ pins, selectedPin, onClose, onCountryClick 
             </div>
             {selectedPin && <div style={{ fontSize: 10, color: 'var(--text3)', fontFamily: 'DM Mono, monospace', marginTop: 2 }}>{selectedPin.storyCount} events · score {selectedPin.score}</div>}
           </div>
-          {selectedPin && <button onClick={onClose} style={{ background: 'none', border: 'none', color: 'var(--text3)', cursor: 'pointer', fontSize: 18, lineHeight: 1, padding: 4 }}>x</button>}
+          {selectedPin && (
+        <div style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
+          
+            href={`https://global-news-pulse-backend.onrender.com/briefing/${selectedPin.countryCode}`}
+            target="_blank"
+            rel="noopener noreferrer"
+            style={{ fontSize: 10, fontFamily: 'DM Mono, monospace', color: 'var(--accent)', background: 'rgba(0,212,255,0.1)', border: '1px solid rgba(0,212,255,0.3)', borderRadius: 4, padding: '3px 8px', textDecoration: 'none', flexShrink: 0 }}
+          >
+            PDF briefing
+          </a>
+          <button onClick={onClose} style={{ background: 'none', border: 'none', color: 'var(--text3)', cursor: 'pointer', fontSize: 18, lineHeight: 1, padding: 4 }}>x</button>
+        </div>
+      )}
         </div>
         {selectedPin && <div style={{ display: 'flex' }}>
           <button style={tabStyle(tab === 'stories')} onClick={() => setTab('stories')}>Stories</button>
