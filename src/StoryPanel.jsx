@@ -47,7 +47,7 @@ export default function StoryPanel({ pins, selectedPin, onClose, onCountryClick 
           </div>
           {selectedPin && (
         <div style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
-          
+          <a
             href={`https://global-news-pulse-backend.onrender.com/briefing/${selectedPin.countryCode}`}
             target="_blank"
             rel="noopener noreferrer"
