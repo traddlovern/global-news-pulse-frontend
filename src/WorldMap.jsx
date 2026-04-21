@@ -236,7 +236,7 @@ function findPinForFeature(feature, pins) {
       "korea, democratic people's republic of": ['north korea'],
       'syrian arab republic': ['syria'],
       'viet nam': ['vietnam'],
-      'lao people's democratic republic': ['laos'],
+      "lao people's democratic republic": ["laos"],
       'tanzania, united republic of': ['tanzania'],
       'bolivia (plurinational state of)': ['bolivia'],
       'venezuela (bolivarian republic of)': ['venezuela'],
